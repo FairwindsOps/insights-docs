@@ -10,6 +10,12 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.22 (2026-11-30)
+### Bug Fixes and Enhancements
+* Update non-major dependencies
+* Openapi bump to `2.9.0` and refactoring
+* Enhance Temporal dispatch to support standalone activities and improve error handling
+
 ## 19.0.21 (2026-11-30)
 ### Bug Fixes and Enhancements
 * Improve otter conversations action items display (UI)
