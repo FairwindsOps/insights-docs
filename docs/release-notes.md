@@ -10,6 +10,13 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.21 (2026-11-30)
+### Bug Fixes and Enhancements
+* Improve otter conversations action items display (UI)
+* Implement otter action items card (UI)
+* Update dependency `npm` to `v11.21.3` (UI)
+* Update non-major dependencies
+
 ## 19.0.20 (2026-11-25)
 ### Bug Fixes and Enhancements
 * Decrease logs for repo scan job
