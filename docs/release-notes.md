@@ -10,6 +10,18 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.23 (2026-12-01)
+### Bug Fixes and Enhancements
+* Update label for sync action items (UI)
+* Update non-major dependencies
+* EPSS refresh workflow and activity
+* Add EPSS feed URL and EPSSScore type for vulnerability tracking
+* Add KEV integration support (parse, downloader and persistence)
+* Integrate UpdateKEVCatalog workflow and activity into general worker
+* Add temporal logger adapter
+* Update module `github.com/fairwindsops/controller-utils` to `v0.4.1`
+* Fix api-handler-returns cursor rule
+
 ## 19.0.22 (2026-11-30)
 ### Bug Fixes and Enhancements
 * Update non-major dependencies
