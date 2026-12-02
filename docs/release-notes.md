@@ -10,6 +10,12 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.24 (2026-12-02)
+### Bug Fixes and Enhancements
+* Update non-major dependencies
+* Restrict networking costs to AmazonEC2
+* Add CVSS score support for CVEs and update related tests
+
 ## 19.0.23 (2026-12-01)
 ### Bug Fixes and Enhancements
 * Update label for sync action items (UI)
