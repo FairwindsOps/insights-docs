@@ -10,6 +10,13 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.25 (2026-12-03)
+### Bug Fixes and Enhancements
+* Add exploitrisk package with scoring logic and tests
+* Added database and S3 costs to API
+* Update non-major dependencies
+* Update EPSS test data and parsing logic
+
 ## 19.0.24 (2026-12-02)
 ### Bug Fixes and Enhancements
 * Update non-major dependencies
