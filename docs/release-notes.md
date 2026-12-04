@@ -10,6 +10,18 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.26 (2026-12-04)
+### Bug Fixes and Enhancements
+* Add exploit risk tab (UI)
+* Fix ui-components renovate (UI)
+* Update `cypress/included` Docker tag to `v16.4.0` (UI)
+* Update non-major dependencies
+* Fix app groups for admins
+* Implement queries and APIs to support the exploit risk tab
+* Implement export API to enable analysis of different calculation models
+* Refactor EPSS score handling to support streaming updates and batch processing in database operations
+* Update module `github.com/open-policy-agent/opa` to `v1.23.0`
+
 ## 19.0.25 (2026-12-03)
 ### Bug Fixes and Enhancements
 * Add exploitrisk package with scoring logic and tests
