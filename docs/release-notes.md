@@ -10,6 +10,16 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.27 (2026-12-07)
+### Bug Fixes and Enhancements
+* Show unknown factors and coverage next to the score (UI)
+* Renovate for insights-ui-components is not upgrading the lock (UI)
+* Update `Node.js` to `v26.14.0` (UI)
+* Update `@fairwindsops/ui-components` digest to `d0994bc` (UI)
+* Update non-major dependencies
+* Add new calculation models
+* Improve unknown data coverage and visibility for exploit risk
+
 ## 19.0.26 (2026-12-04)
 ### Bug Fixes and Enhancements
 * Add exploit risk tab (UI)
