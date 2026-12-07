@@ -10,6 +10,11 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.28 (2026-12-07)
+### Bug Fixes and Enhancements
+* Update `@fairwindsops/ui-components` digest to `a7f7e5f` (UI)
+* Add total networking costs to API
+
 ## 19.0.27 (2026-12-07)
 ### Bug Fixes and Enhancements
 * Show unknown factors and coverage next to the score (UI)
