@@ -10,6 +10,12 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.30 (2026-12-08)
+### Bug Fixes and Enhancements
+* Improve row selection performance on exploit risk tab (UI)
+* Revert query usages to use v1 again
+* Add costs alert workflow
+
 ## 19.0.29 (2026-12-08)
 ### Bug Fixes and Enhancements
 * Implement new exploit risk signals SQL and associated test data
