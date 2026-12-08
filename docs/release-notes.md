@@ -10,6 +10,14 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.29 (2026-12-08)
+### Bug Fixes and Enhancements
+* Implement new exploit risk signals SQL and associated test data
+* Calculate total costs for alerting
+* Add API support for cost alert
+* Update LLM catalog with Amazon Ergo 1.0
+* Update non-major dependencies
+
 ## 19.0.28 (2026-12-07)
 ### Bug Fixes and Enhancements
 * Update `@fairwindsops/ui-components` digest to `a7f7e5f` (UI)
