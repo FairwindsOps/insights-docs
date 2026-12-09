@@ -6,6 +6,8 @@ meta:
 # Kyverno
 Refer to the [Kyverno documentation](https://kyverno.io/docs/) for using Kyverno in your project. Make sure you have [installed Kyverno](https://kyverno.io/docs/installation/) with the accompanying CRDs before proceeding.
 
+The report includes `kyvernoVersion`, the image tag of the Kyverno admission controller. The field is empty when that controller is not found.
+
 ## Setup
 Here is an example of installing Kyverno with the `test-org` organization and `prod` cluster:
 

@@ -71,6 +71,7 @@ module.exports = {
             children: [
               'technical-details/reports/polaris',
               'technical-details/reports/trivy',
+              'technical-details/reports/image-trust',
               'technical-details/reports/goldilocks',
               'technical-details/reports/resource-metrics',
               'technical-details/reports/opa',

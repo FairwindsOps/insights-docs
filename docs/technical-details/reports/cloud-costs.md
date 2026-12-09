@@ -1,7 +1,9 @@
 # Cloud Costs Report
-The Fairwinds Cloud Costs report syncs your Cloud billing data with Insights so
-it can know precisely what you're spending on nodes and use that
-information to infer accurate workload costs.
+The Fairwinds Cloud Costs report syncs your cloud billing data with Insights so
+it can know what you're spending on nodes and use that
+information to infer accurate workload costs. On AWS, the same report can also
+include database services and S3 when those resources carry their own
+cost-allocation tags.
 
 We currently support AWS, GCP (including GKE Standard and GKE Autopilot), and Azure (Alpha).
 
@@ -31,6 +33,8 @@ Follow the steps below to setup your CUR Processing Infrastructure for each AWS 
 * Finally, [configure the `cloudcosts` report within the `values.yaml` file of your Insights Agent](#configuring-the-insights-cloudcosts-report-for-aws)
 
 >For convenience, we've provided some [Terraform scripts](#terraform), which can create the necessary AWS resources below.
+
+<span id="agent-configuration"></span>
 
 ### Configuring the Insights `cloudcosts` report for AWS 
 Once the AWS resources are in place, you'll need to configure the
@@ -68,6 +72,11 @@ cloudcosts:
     table: fairwinds_insights_cur_report
     catalog: AwsDataCatalog
     workgroup: cur_athena_workgroup
+    # Optional. Set both keys in a pair, or neither. Requires insights-agent 6.36.0+ (cloud-costs 1.2.1+).
+    # databasetagkey: cost_area
+    # databasetagvalue: staging
+    # s3tagkey: cost_area
+    # s3tagvalue: staging
 ```
 
 * **database**: the database created on AWS Glue Data
@@ -84,6 +93,8 @@ tagkey    = aws_eks_cluster_name
 ```
 Athena column in this case is resource_tags_aws_eks_cluster_name
 * **tagvalue**: the value associated to the tag for filtering. Ex: production, staging
+* **databasetagkey** / **databasetagvalue**: optional pair (insights-agent 6.36.0 or newer, cloud-costs 1.2.1 or newer). When both are set, the report also includes AWS database lines that carry this cost-allocation tag. The key uses the same `tagprefix` as the cluster tag. Covered product codes are RDS (including Aurora), DynamoDB, ElastiCache, MemoryDB, DocumentDB, Neptune, Keyspaces, Timestream, DAX, and QLDB. Redshift is not included. Other services that happen to use the same tag stay out. Setting only one of the two values makes Helm fail the install. cloud-costs 1.2.0 called these flags `--rdstagkey` and `--rdstagvalue`; 1.2.1 renamed them.
+* **s3tagkey** / **s3tagvalue**: optional pair, same chart and image versions. When both are set, the report also includes Amazon S3 lines tagged with this key and value. Same `tagprefix` rules, and both values are required together.
 * **catalog**: default AWS Glue Catalog is AwsDataCatalog
 * **workgroup**: workgroup created on Athena to be used on querying
 * **days**: number of days of cost data to query (default: 5)

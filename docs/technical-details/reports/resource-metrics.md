@@ -34,8 +34,30 @@ prometheus-metrics:
   installPrometheusServer: true
 ```
 
+## Grafana Mimir and other multi-tenant backends
+
+Point `address` at the backend and set `tenantId`. The collector sends that value as the `X-Scope-OrgID` header. Put the bearer token in a Secret (`bearerTokenSecretKey` defaults to `token`). `bearerToken` sets the same token inline.
+
+```yaml
+prometheus-metrics:
+  enabled: true
+  address: "http://<mimir-gateway>.<namespace>.svc.cluster.local:<port>"
+  tenantId: my-tenant
+  bearerTokenSecretName: mimir-token
+```
+
+## GPU
+
+GPU requests and limits are collected from kube-state-metrics with no extra exporter. The report uses metric name `GPU`. Requests and limits are milli-GPUs (a request of 1 GPU is `1000`). Utilization is a percentage and is included only when a vendor exporter is scraped by the same Prometheus:
+
+* NVIDIA: DCGM Exporter (`DCGM_FI_DEV_GPU_UTIL`). The chart can install it with `dcgm-exporter.enabled: true`. The default `nodeSelector` is `accelerator: nvidia` (Azure AKS). Set it for your GPU nodes.
+* AMD: AMD Device Metrics Exporter (`GPU_GFX_ACTIVITY`). The chart can install it with `amd-device-metrics-exporter.enabled: true`.
+* Intel: Intel GPU Plugin (`intel_gpu_engine_render_active`)
+
+Resource types read from kube-state-metrics are `nvidia.com/gpu`, `nvidia.com/gpu.shared`, `amd.com/gpu`, `intel.com/gpu`, `habana.ai/gaudi`, `k8s.amazonaws.com/vgpu`, and `google.com/tpu`.
+
 ## Sample Report
-Prometheus Collector contains CPU and Memory usage for different workloads
+Prometheus Collector contains CPU, memory, and, when GPUs are in use, GPU usage for different workloads
 ```json
 {
     "Values": [

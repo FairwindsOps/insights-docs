@@ -31,6 +31,28 @@ You can then access the dashboard via port-forward:
 kubectl port-forward -n fairwinds-insights svc/fairwinds-insights-dashboard 8080:80
 ```
 
+## Vulnerability feeds
+On install and upgrade, the chart creates two Temporal schedules that keep vulnerability data current:
+
+* `hourly-kev-sync` runs `UpdateKEVCatalogWorkflow` every hour, on the hour, and refreshes the CISA Known Exploited Vulnerabilities catalog.
+* `daily-epss-sync` runs `UpdateEPSSScoresWorkflow` daily at 14:00 UTC, after the FIRST EPSS scores publish.
+
+Setting `temporalSchedulers` replaces that list. Copy both entries when you add a schedule of your own:
+
+```yaml
+temporalSchedulers:
+  - name: hourly-kev-sync
+    workflowType: UpdateKEVCatalogWorkflow
+    taskQueue: general.wq
+    cron: "0 * * * *"
+    overlapPolicy: Skip
+  - name: daily-epss-sync
+    workflowType: UpdateEPSSScoresWorkflow
+    taskQueue: general.wq
+    cron: "0 14 * * *"
+    overlapPolicy: Skip
+```
+
 ## Hardening
 The default configuration will give you a working version of Fairwinds Insights.
 But there are a few issues you'll want to solve before starting to use it seriously:
