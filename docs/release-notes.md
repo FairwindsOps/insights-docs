@@ -10,6 +10,14 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.31 (2026-12-09)
+### Bug Fixes and Enhancements
+* Enhance exploit risk model by adding confidence levels and updating API fields (UI)
+* Update non-major dependencies
+* Add total costs to API
+* Add confidence to the API, improve absence of polaris and optional fields
+* Restrict workflows to the main branch for kyverno E2E tests
+
 ## 19.0.30 (2026-12-08)
 ### Bug Fixes and Enhancements
 * Improve row selection performance on exploit risk tab (UI)
