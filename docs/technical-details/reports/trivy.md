@@ -70,7 +70,9 @@ trivy:
 ```
 
 ## Sample Report 
-Trivy reports contain a list of images running in the cluster as well as any CVEs in those images
+Trivy reports contain a list of images running in the cluster as well as any CVEs in those images.
+Each entry under `Vulnerabilities` includes `CVSSScore` (0–10) when a source reports one.
+The score is the one Trivy used for the severity: CVSS v4.0, then v3, then v2, taken from the severity source, then NVD, Red Hat, and GHSA.
 ```json
 {
     "Images": [
@@ -106,7 +108,8 @@ Trivy reports contain a list of images running in the cluster as well as any CVE
             ],
             "Severity": "MEDIUM",
             "Title": "",
-            "VulnerabilityID": "CVE-2011-3374"
+            "VulnerabilityID": "CVE-2011-3374",
+            "CVSSScore": 4.3
         }
     }
 }

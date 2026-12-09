@@ -12,6 +12,10 @@ The Workloads report uploads a list of all the workloads running in your cluster
 including `Deployments`, `Jobs`, `CronJobs`, `ReplicaSets`, `DaemonSets` and `Pods`.
 This information is used to generate the information in the workloads page. Make sure to have Goldilocks or Prometheus Collector installed.
 
+Deployments and StatefulSets include `DesiredReplicas` and `ReadyReplicas`.
+CronJobs include `Suspend`, `LastScheduleTime`, and `LastSuccessfulTime`.
+A controller can also include `NodeNames` (nodes where its Running pods are scheduled) and `VolumeClaims` (`Name` is the pod volume name, `ClaimName` is the PersistentVolumeClaim).
+
 The Workloads report does not generate any Action Items.
 
 ## Report schedule 
@@ -19,7 +23,9 @@ Even though it's possible to change the report schedule we recommend to keep the
 Report missing for more than 3h is considered Offline in Clusters page.
 
 ## Sample Report 
-Workloads reports contain a list of workloads, Namespaces and Nodes in the cluster
+Workloads reports contain a list of workloads, Namespaces and Nodes in the cluster.
+The report can also include `Ingresses`, `Services`, `PersistentVolumeClaims`, `NamespaceCounts`, and `Images`.
+`Karpenter` is present when Karpenter CRDs are installed, and `GatewayAPI` when Gateway API CRDs are installed. Those objects are omitted otherwise.
 ```json
 {
     "CreationTime": "2020-02-11T19:08:07.287236228Z",
@@ -50,7 +56,10 @@ Workloads reports contain a list of workloads, Namespaces and Nodes in the clust
             "Name": "coredns",
             "Namespace": "kube-system",
             "ParentUID": "",
-            "UID": "081e8080-4649-420b-87da-ff48401842a7"
+            "UID": "081e8080-4649-420b-87da-ff48401842a7",
+            "DesiredReplicas": 2,
+            "ReadyReplicas": 2,
+            "NodeNames": ["kind-control-plane"]
         }
     ],
     "Namespaces": [
