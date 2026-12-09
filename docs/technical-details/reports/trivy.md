@@ -69,6 +69,20 @@ trivy:
       iam.gke.io/gcp-service-account: {IAM_SA_NAME}@{IAM_SA_PROJECT_ID}.iam.gserviceaccount.com
 ```
 
+## Trivy server
+
+By default the scan downloads the vulnerability database inside the Trivy job. To use a Trivy server instead, set `trivy.server.serverUrl`. The agent chart can install that server when `installTrivyServer` is true:
+
+```yaml
+trivy:
+  enabled: true
+  server:
+    installTrivyServer: true
+    serverUrl: http://trivy-server:4954
+```
+
+Leave `installTrivyServer` false and set `serverUrl` when the server is already running elsewhere.
+
 ## Sample Report 
 Trivy reports contain a list of images running in the cluster as well as any CVEs in those images.
 Each entry under `Vulnerabilities` includes `CVSSScore` (0–10) when a source reports one.

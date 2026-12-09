@@ -118,6 +118,9 @@ then cross-check these against images in your cluster.
 You may need to grant Trivy access to [private images](/technical-details/reports/trivy#private-images) if your nodes
 don't automatically have access to your private Docker registries.
 
+### Image Trust
+Image Trust needs `view` access to the cluster to discover running images, and network access to the registries that store Cosign signatures. Keyless verification also needs access to Sigstore. See [Image Trust](/technical-details/reports/image-trust).
+
 ### Workloads
 The Workloads report needs `view` access to your cluster.
 
