@@ -10,6 +10,15 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.32 (2026-12-10)
+### Bug Fixes and Enhancements
+* Add header cluster filtering support (UI)
+* Refactor exploit risk tier and update related API and UI components (UI)
+* Add export button and confidence information (UI)
+* Add database and S3 costs to UI (UI)
+* Fix NotificationID for Costs alert
+* Refactor exploit risk scoring model to v1 and API parameters
+
 ## 19.0.31 (2026-12-09)
 ### Bug Fixes and Enhancements
 * Enhance exploit risk model by adding confidence levels and updating API fields (UI)
