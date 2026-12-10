@@ -10,6 +10,11 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.34 (2026-12-10)
+### Bug Fixes and Enhancements
+* Add support for MS Teams in Costs alert (UI)
+* Enhance exploit risk findings UI with pagination, sorting, and improved filtering options (UI)
+
 ## 19.0.33 (2026-12-10)
 ### Bug Fixes and Enhancements
 * Add UI for costs alert setup (UI)
