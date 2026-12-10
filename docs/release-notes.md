@@ -10,6 +10,11 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.33 (2026-12-10)
+### Bug Fixes and Enhancements
+* Add UI for costs alert setup (UI)
+* Move scoring, pagination and sorting to SQL
+
 ## 19.0.32 (2026-12-10)
 ### Bug Fixes and Enhancements
 * Add header cluster filtering support (UI)
