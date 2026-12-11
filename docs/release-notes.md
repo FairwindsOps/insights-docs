@@ -10,6 +10,12 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.35 (2026-12-11)
+### Bug Fixes and Enhancements
+* Add support for database cost alert
+* Add daily exploit risk backlog snapshot Temporal workflow
+* Create migration and database layer for backlog trend data
+
 ## 19.0.34 (2026-12-10)
 ### Bug Fixes and Enhancements
 * Add support for MS Teams in Costs alert (UI)
