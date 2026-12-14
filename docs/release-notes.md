@@ -10,6 +10,13 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.36 (2026-12-14)
+### Bug Fixes and Enhancements
+* Implement backlog trend feature for exploit risk analysis (UI)
+* Add support for database cost alert on UI (UI)
+* Enhance exploit risk scoring model and backlog trend fixtures
+* Add exploit risk backlog trend API endpoint
+
 ## 19.0.35 (2026-12-11)
 ### Bug Fixes and Enhancements
 * Add support for database cost alert
