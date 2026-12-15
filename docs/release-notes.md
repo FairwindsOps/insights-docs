@@ -10,6 +10,10 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.37 (2026-12-15)
+### Bug Fixes and Enhancements
+* Improve exploit risk query performance and add more tests
+
 ## 19.0.36 (2026-12-14)
 ### Bug Fixes and Enhancements
 * Implement backlog trend feature for exploit risk analysis (UI)
