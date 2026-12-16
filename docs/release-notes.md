@@ -10,6 +10,14 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.38 (2026-12-16)
+### Bug Fixes and Enhancements
+* Update `@fairwindsops/ui-components` digest to `19a23a3` (UI)
+* Fix `mv_image_vulnerabilities_v2_XYZ` materialized views being created with PG app user as owner
+* Fix exploit risk app group columns SQL duplicated column
+* Update LLM catalog with GPT-6.3 Astra
+* Update non-major dependencies
+
 ## 19.0.37 (2026-12-15)
 ### Bug Fixes and Enhancements
 * Improve exploit risk query performance and add more tests
