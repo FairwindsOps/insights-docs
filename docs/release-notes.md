@@ -10,6 +10,10 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.39 (2026-12-17)
+### Bug Fixes and Enhancements
+* Add source field to nova report items and expose it via API
+
 ## 19.0.38 (2026-12-16)
 ### Bug Fixes and Enhancements
 * Update `@fairwindsops/ui-components` digest to `19a23a3` (UI)
