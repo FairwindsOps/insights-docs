@@ -10,6 +10,12 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.40 (2026-12-18)
+### Bug Fixes and Enhancements
+* Update add-ons view to support different sources, dynamic table height (UI)
+* Update `cypress/included` Docker tag to `v16.5.1` (UI)
+* Update non-major dependencies
+
 ## 19.0.39 (2026-12-17)
 ### Bug Fixes and Enhancements
 * Add source field to nova report items and expose it via API
