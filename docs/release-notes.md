@@ -10,6 +10,13 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.41 (2026-12-21)
+### Bug Fixes and Enhancements
+* Improve error handling for otter sync action items and remove dark theme beta badge (UI)
+* Update LLM catalog with Azure GPT-6.3 Astra and Gemini Helium
+* Update non-major dependencies
+* Update dependency `aquasecurity/trivy` to `v0.77.0` and `glob` to `v15` (UI)
+
 ## 19.0.40 (2026-12-18)
 ### Bug Fixes and Enhancements
 * Update add-ons view to support different sources, dynamic table height (UI)
