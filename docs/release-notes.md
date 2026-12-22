@@ -16,6 +16,12 @@ sidebarDepth: 1
 * Expose risk scoring for individual workloads
 * Update non-major dependencies (UI)
 
+## 19.0.42 (2026-12-22)
+### Bug Fixes and Enhancements
+* Remove super admin restrictions and remove action buttons (UI)
+* Add temporal activity to delete old exploit risk backlog snapshots
+* Update non-major dependencies
+
 ## 19.0.41 (2026-12-21)
 ### Bug Fixes and Enhancements
 * Improve error handling for otter sync action items and remove dark theme beta badge (UI)
