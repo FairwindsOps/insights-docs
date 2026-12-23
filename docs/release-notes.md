@@ -14,7 +14,7 @@ sidebarDepth: 1
 ### Bug Fixes and Enhancements
 * Improve responsive layout and add screen resolution guidelines for ExploitRisk (UI)
 * Add CVSS metadata (version and source) to ExploitRisk finding details (UI)
-* Update `@fairwindsops/ui-components` digest to `b228bf9` (UI)
+* Update `@fairwindsops/ui-components` digest to latest (UI)
 * Fix Node.js version (UI)
 * Update ExploitRisk SQL signals and score to prefer structured CVSS over deprecated field
 * Add CVSS score sources and versions for CVEs and ExploitRisk findings
