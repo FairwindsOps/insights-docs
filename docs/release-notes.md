@@ -10,6 +10,13 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.45 (2026-12-28)
+### Bug Fixes and Enhancements
+* Update `cypress/included` Docker tag to `v16.6.0` (UI)
+* Update non-major dependencies (UI)
+* Update LLM catalog with Claude Opus 5.6 and Sonnet 5.6
+* Add support for private incidents in incident.io webhooks
+
 ## 19.0.44 (2026-12-23)
 ### Bug Fixes and Enhancements
 * Improve responsive layout and add screen resolution guidelines for ExploitRisk (UI)
