@@ -10,6 +10,10 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.47 (2026-12-28)
+### Bug Fixes and Enhancements
+* Add external-dns annotations to production gRPC ingress
+
 ## 19.0.45 (2026-12-28)
 ### Bug Fixes and Enhancements
 * Update `cypress/included` Docker tag to `v16.6.0` (UI)
