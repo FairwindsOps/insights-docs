@@ -10,6 +10,11 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.50 (2026-12-30)
+### Bug Fixes and Enhancements
+* Update `cypress/included` Docker tag to `v16.7.0` (UI)
+* Update non-major dependencies (UI)
+
 ## 19.0.49 (2026-12-30)
 ### Bug Fixes and Enhancements
 * Update module `go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp` to `v1.48.0`
