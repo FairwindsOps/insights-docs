@@ -10,6 +10,10 @@ sidebarDepth: 1
 ---
 # Release Notes
 
+## 19.0.49 (2026-12-30)
+### Bug Fixes and Enhancements
+* Update module `go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp` to `v1.48.0`
+
 ## 19.0.47 (2026-12-28)
 ### Bug Fixes and Enhancements
 * Add external-dns annotations to production gRPC ingress
